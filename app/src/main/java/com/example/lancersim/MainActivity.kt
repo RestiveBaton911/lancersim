@@ -192,7 +192,11 @@ fun SierraSim(context: Context, cameraManager: CameraManager?, cameraId: String?
             contentScale = ContentScale.Fit,
             modifier = Modifier
                 .fillMaxSize()
-                .graphicsLayer(rotationZ = -90f) // gira si tu imagen es horizontal
+                .graphicsLayer(
+                    rotationZ = 90f,
+                    scaleX = 1.6f,   // aumenta ancho
+                    scaleY = 1.6f    // aumenta alto
+                )
         )
 
         Column(
